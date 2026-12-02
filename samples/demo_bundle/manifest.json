@@ -1,0 +1,22 @@
+{
+  "assets": [
+    {
+      "title": "Hero Banner",
+      "file": "hero.png",
+      "file_type": "IMAGE",
+      "duration_seconds": 8
+    },
+    {
+      "title": "Promo Slide",
+      "file": "promo.png",
+      "file_type": "IMAGE",
+      "duration_seconds": 6
+    },
+    {
+      "title": "Lobby Ticker",
+      "file_type": "TICKER_TEXT",
+      "text": "Now playing — Multi-Screen Digital Signage demo bundle",
+      "duration_seconds": 5
+    }
+  ]
+}
